@@ -64,3 +64,5 @@ To remove it completely from the filesystem, disable it first and then delete `p
 ## Localization
 
 - **Languages:** English, Romanian
+- **Contribute:** Help translate Widget Enhancer into your language on [Crowdin](https://crowdin.com/project/widget-enhancer).
+
