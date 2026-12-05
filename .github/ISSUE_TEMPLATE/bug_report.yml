@@ -1,1 +1,61 @@
+name: Bug Report
+description: Report a problem with Widget Enhancer.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug. Please describe the problem clearly and avoid sharing passwords, tokens, personal data, or private database records.
 
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug description
+      description: What went wrong?
+      placeholder: Describe the problem and what you see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can the problem be reproduced?
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should happen instead?
+    validations:
+      required: true
+
+  - type: input
+    id: rukovoditel_version
+    attributes:
+      label: Rukovoditel version
+      placeholder: "e.g. 3.7.3"
+    validations:
+      required: true
+
+  - type: input
+    id: plugin_version
+    attributes:
+      label: Widget Enhancer version
+      placeholder: "e.g. v1.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or error messages
+      description: Optional. You can paste screenshots or sanitized error messages here.
+    validations:
+      required: false
