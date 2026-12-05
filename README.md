@@ -12,6 +12,8 @@ Widget Enhancer adds clickable titles and Quick View to Rukovoditel's native **S
 
 Each Summary widget can be configured independently.
 
+<img width="1672" height="941" alt="Widget Enhancer UI Showcase" src="https://github.com/user-attachments/assets/33aa33af-37c6-4257-9990-06b60c7a95ac" />
+
 ## Requirements
 
 - **Rukovoditel 3.7 or newer**, with the native Widgets feature available.
