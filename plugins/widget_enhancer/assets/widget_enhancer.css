@@ -1,0 +1,56 @@
+/* Layout only. Colors, borders, backgrounds and corners come from Rukovoditel and the active skin. */
+#we-widget-list .we-settings-column {
+    width: 110px;
+}
+
+#we-widget-list .we-status-column {
+    width: 145px;
+    white-space: nowrap;
+}
+
+.we-fields-group {
+    margin-bottom: 18px;
+}
+
+.we-fields-group .we-entity-name {
+    margin: 0 0 10px;
+}
+
+/* Clickable widget affordances; native widget appearance is unchanged. */
+.widget.we-enhanced .we-linked-title,
+.widget.we-enhanced.we-has-quickview .widget-value-name,
+.widget.we-enhanced.we-has-quickview .highcharts-point,
+.widget.we-enhanced.we-has-quickview .highcharts-axis-labels text {
+    cursor: pointer;
+}
+
+.widget.we-enhanced .we-linked-title:hover,
+.widget.we-enhanced .we-linked-title:focus-visible {
+    text-decoration: underline;
+}
+
+/* Scroll the records, not the native modal header and footer. */
+#we-quickview .we-records-scroll {
+    max-height: calc(100dvh - 180px - env(safe-area-inset-bottom, 0px));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+}
+
+#we-quickview .we-record-fields {
+    margin-top: 4px;
+}
+
+#we-quickview .we-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+@media (max-width: 767px) {
+    #we-quickview .we-records-scroll {
+        max-height: calc(100dvh - 200px - env(safe-area-inset-bottom, 0px));
+    }
+}
