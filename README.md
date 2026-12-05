@@ -1,4 +1,5 @@
 # Widget Enhancer
+<a title="Crowdin" target="_blank" href="https://crowdin.com/project/widget-enhancer"><img src="https://badges.crowdin.net/widget-enhancer/localized.svg"></a> ![License](https://img.shields.io/badge/License-MIT-248049)
 
 Widget Enhancer adds clickable titles and Quick View to Rukovoditel's native **Summary widgets**.
 
@@ -59,7 +60,6 @@ To disable the plugin, remove `widget_enhancer` from the `AVAILABLE_PLUGINS` lis
 
 To remove it completely from the filesystem, disable it first and then delete `plugins/widget_enhancer/`. This does not delete native Rukovoditel widgets or their calculations. Saved plugin settings remain in the database unless removed separately.
 
-## License
+## Localization
 
-Released under the [MIT License](LICENSE).  
-Copyright (c) 2026 Danut Hintariu.
+- **Languages:** English, Romanian
