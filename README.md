@@ -1,68 +1,51 @@
-# Widget Enhancer
-<a title="Crowdin" target="_blank" href="https://crowdin.com/project/widget-enhancer"><img src="https://badges.crowdin.net/widget-enhancer/localized.svg"></a>
-<a href="https://github.com/danuthintariu/Widget_Enhancer/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-248049"></a>
+# 🛠️ Widget Enhancer
 
-Widget Enhancer adds clickable titles and Quick View to Rukovoditel's native **Summary widgets**.
+Add **clickable titles** and **Quick View** to Rukovoditel's native **Summary widgets**.
 
-## Features
+## ✨ Features
 
-- **Clickable titles** — Optionally link a widget title to another page in Rukovoditel.
-- **Quick View** — Click a COUNT chart bar, axis label, or table row to see the records behind the result.
-- **Custom fields** — Choose up to eight additional fields per entity and display 10–50 records per page.
-- **Easy access to settings** — Adds a **Widget Enhancer** button next to **Widget groups** on the native **Widgets** page, giving administrators a direct shortcut to the plugin configuration.
+- **Quick View** — Click a COUNT bar, label, or table row to see matching records.
+- **Custom fields & pagination** — Show up to 8 extra fields per entity, with 10–50 records per page.
+- **Clickable titles** — Optionally link widget titles to internal Rukovoditel pages.
+- **Easy configuration** — Configure widgets individually, with a shortcut beside **Widget groups** on the native **Widgets** page.
 - **Native interface** — Uses Rukovoditel's existing styles.
-
-Each Summary widget can be configured independently.
 
 <img width="1672" height="941" alt="Widget Enhancer UI Showcase" src="https://github.com/user-attachments/assets/33aa33af-37c6-4257-9990-06b60c7a95ac" />
 
-## Requirements
+## ⚙️ Requirements
 
-- **Rukovoditel 3.7 or newer**, with the native Widgets feature available.
-- Administrator access to install and configure the plugin.
+- **Rukovoditel 3.7+**, with native Widgets available.
+- Administrator access. **No paid Extension required.**
 
-The paid Rukovoditel Extension is **not required**.
+## 📦 Installation
 
-## Installation
-
-1. Download the installation ZIP from [Releases](https://github.com/danuthintariu/Widget_Enhancer/releases) and extract it into the root directory of your Rukovoditel installation. The plugin should be located at `plugins/widget_enhancer/`.
-2. Open `config/server.php` and add `widget_enhancer` to the `AVAILABLE_PLUGINS` list.
-
-   If `AVAILABLE_PLUGINS` is not defined, add:
+1. Download the installation ZIP from [Releases](https://github.com/danuthintariu/Widget_Enhancer/releases) and extract it into your Rukovoditel root. The files should be in `plugins/widget_enhancer/`.
+2. Add `widget_enhancer` to `AVAILABLE_PLUGINS` in `config/server.php`. If the constant does not exist, add:
 
    ```php
    define('AVAILABLE_PLUGINS', 'widget_enhancer');
    ```
 
-   If it is already defined, just add `,widget_enhancer` to its existing value. Keep the other plugins and do not define the constant a second time.
-4. Sign in as administrator and open **Widget Enhancer** from the application menu, or use the new **Widget Enhancer** button next to **Widget groups** on the **Widgets** page.
-5. Select **Configure** for a Summary widget, enable the features you want, and save.
+   If it already exists, append `,widget_enhancer` to its current value; do not redefine it.
+3. Sign in as administrator and open **Widget Enhancer** from the menu or the shortcut beside **Widget groups** on the native **Widgets** page.
+4. Choose **Configure** for a Summary widget, enable the desired options, and save.
 
-No additional database tables or migrations are needed.
+No database migrations or additional tables are needed.
 
-## How Quick View works
+## 🔄 Updating or removing
 
-When Quick View is enabled, clicking a **COUNT** result opens a paginated list of matching records. You can choose which additional fields appear for each entity.
+- **Update:** Replace the files in `plugins/widget_enhancer/`. Keep `AVAILABLE_PLUGINS` and saved settings. Reload any open configuration form.
+- **Disable:** Remove `widget_enhancer` from `AVAILABLE_PLUGINS`.
+- **Remove:** Disable first, then delete `plugins/widget_enhancer/`. Native widgets remain intact; saved plugin settings remain in the database unless deleted separately.
 
-Quick View follows Rukovoditel's record and field permissions, including user-group permissions and individual User Roles. Users only receive details they are allowed to view. As a result, the number of visible records may be smaller than the COUNT displayed on the widget.
+## 🌐 Languages
 
-Quick View supports **COUNT** calculations only. Field values appear as plain text rather than rich editors or file previews.
+**Available:** 
+- 🇬🇧 English
+- 🇷🇴 Romanian
+  
+**Contribute:**
+  - Help translate Widget Enhancer on your language using [Crowdin](https://crowdin.com/project/widget-enhancer).
 
-If the installed Rukovoditel version does not include native Widgets, the plugin displays a compatibility notice instead of loading widget data.
-
-## Updating
-
-1. Replace the contents of `plugins/widget_enhancer/` with the files from the new release.
-2. Leave the `AVAILABLE_PLUGINS` entry and saved plugin settings in place. Reload any configuration page that was open during the update.
-
-## Disabling or removing
-
-To disable the plugin, remove `widget_enhancer` from the `AVAILABLE_PLUGINS` list in `config/server.php`.
-
-To remove it completely from the filesystem, disable it first and then delete `plugins/widget_enhancer/`. This does not delete native Rukovoditel widgets or their calculations. Saved plugin settings remain in the database unless removed separately.
-
-## Localization
-
-- **Languages:** English, Romanian
-- **Contribute:** Help translate Widget Enhancer into your language on [Crowdin](https://crowdin.com/project/widget-enhancer).
-
+<a title="Crowdin" target="_blank" href="https://crowdin.com/project/widget-enhancer"><img src="https://badges.crowdin.net/widget-enhancer/localized.svg"></a> 
+<a href="https://github.com/danuthintariu/Widget_Enhancer/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-248049"></a>
