@@ -1,5 +1,6 @@
 # Widget Enhancer
-<a title="Crowdin" target="_blank" href="https://crowdin.com/project/widget-enhancer"><img src="https://badges.crowdin.net/widget-enhancer/localized.svg"></a> ![License](https://img.shields.io/badge/License-MIT-248049)
+<a title="Crowdin" target="_blank" href="https://crowdin.com/project/widget-enhancer"><img src="https://badges.crowdin.net/widget-enhancer/localized.svg"></a>
+<a href="https://github.com/danuthintariu/Widget_Enhancer/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-248049"></a>
 
 Widget Enhancer adds clickable titles and Quick View to Rukovoditel's native **Summary widgets**.
 
